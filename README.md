@@ -8,15 +8,9 @@
 
 <br/>
 
-
-<div align="center">
-  <img
-    src="./female-developer.gif"
-    width="420"
-    alt="Female Software Developer Coding Animation"
-  />
-</div>
-
+<img src="./YOUR_FEMALE_DEVELOPER_GIF_URL.gif"
+     width="420"
+     alt="Female Software Developer Coding Animation"/>
 
 <br/>
 
@@ -26,7 +20,7 @@ Wah Engineering College
 
 <br/>
 
-<a href="https://github.com/khadijamehwish">
+<a href="https://github.com/Khadija-Mehwish">
 <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
 
@@ -93,13 +87,13 @@ I enjoy developing practical projects, exploring new technologies, and applying 
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=khadijamehwish&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Khadija-Mehwish&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khadijamehwish&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khadija-Mehwish&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=khadijamehwish&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=Khadija-Mehwish&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -129,7 +123,7 @@ I enjoy developing practical projects, exploring new technologies, and applying 
 
 <div align="center">
 
-<a href="https://github.com/khadijamehwish">
+<a href="https://github.com/Khadija-Mehwish">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
