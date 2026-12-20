@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="./YOUR_FEMALE_DEVELOPER_GIF_URL.gif"
+<img src="./female-developer.gif"
      width="420"
      alt="Female Software Developer Coding Animation"/>
 
