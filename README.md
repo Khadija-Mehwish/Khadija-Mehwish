@@ -10,7 +10,7 @@
 
 <img src="YOUR_FEMALE_DEVELOPER_GIF_URL"
      width="420"
-     alt="Female Software Developer Coding Animation"/>
+     alt="YOUR_FEMALE_DEVELOPER_GIF_URL"/>
 
 <br/>
 
