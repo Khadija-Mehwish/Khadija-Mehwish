@@ -9,7 +9,11 @@
 
 <br/>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="340" alt="Coding animation"/>
+<div align="center">
+  <img src="YOUR_FEMALE_DEVELOPER_GIF_URL"
+       width="420"
+       alt="Female Software Developer Animation">
+</div>
 
 **BS Software Engineering Student | Wah Engineering College**
 
