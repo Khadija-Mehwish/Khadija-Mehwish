@@ -1,39 +1,47 @@
-
 <div align="center">
 
 # KHADIJA MEHWISH
 
 ### ASPIRING SOFTWARE ENGINEER
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Passionate+about+Software+Development;Learning+%26+Building+Every+Day;Turning+Ideas+into+Code" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Aspiring+Software+Developer;Passionate+about+Technology;Learning+%26+Building+Every+Day" alt="Typing Animation"/>
 
 <br/>
 
-<div align="center">
-  <img src="YOUR_FEMALE_DEVELOPER_GIF_URL"
-       width="420"
-       alt="Female Software Developer Animation">
-</div>
+<img src="./YOUR_FEMALE_DEVELOPER_GIF_URL"
+     width="420"
+     alt="Female Software Developer Coding Animation"/>
 
-**BS Software Engineering Student | Wah Engineering College**
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_GITHUB_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+**BS Software Engineering Student**
+
+Wah Engineering College
+
+<br/>
+
+<a href="https://github.com/khadijamehwish">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
 
 </div>
 
 ---
 
-## ABOUT ME
+## PROFESSIONAL INTRODUCTION
 
-I am a Software Engineering student passionate about building software solutions and exploring modern technologies.
+I am a Software Engineering student passionate about software development, programming, and modern web technologies.
 
-I enjoy transforming ideas into practical projects while continuously improving my programming, analytical thinking, and problem-solving abilities.
+I enjoy developing practical projects, exploring new technologies, and applying my technical knowledge to solve problems. My goal is to continuously improve my development skills and grow as a professional software engineer.
 
-- Currently strengthening my software development skills.
-- Exploring web application development.
-- Interested in writing clean and maintainable code.
-- Enjoy learning through practical projects and collaboration.
+- Interested in Software Development and Web Technologies.
+- Learning programming and database management.
+- Practicing problem-solving and logical thinking.
+- Exploring collaborative software development.
 
 ---
 
@@ -43,78 +51,71 @@ I enjoy transforming ideas into practical projects while continuously improving 
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,java" alt="C++ and Java"/>
+<img src="https://skillicons.dev/icons?i=cpp,java" alt="Programming Languages"/>
 
 ### Web Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php" alt="HTML, CSS, JavaScript and PHP"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,php" alt="Web Development"/>
 
 ### Database & Development Tools
 
-<img src="https://skillicons.dev/icons?i=mysql,vscode,git,github" alt="MySQL, VS Code, Git and GitHub"/>
+<img src="https://skillicons.dev/icons?i=mysql,vscode,git,github" alt="Development Tools"/>
 
 </div>
 
-**Additional Tools:** XAMPP, Emu8086, Multisim and Proteus.
+**Additional Tools:** XAMPP, Emu8086, Multisim, Proteus and Microsoft Office.
 
 ---
 
-## FEATURED ACADEMIC PROJECTS
-<table align="center">
-  <tr>
-    <th align="center">PROJECT</th>
-    <th align="center">DESCRIPTION</th>
-    <th align="center">TECHNOLOGY</th>
-  </tr>
-  <tr>
-    <td align="center">Library Management System</td>
-    <td align="center">Library record management</td>
-    <td align="center">C++</td>
-  </tr>
-  <tr>
-    <td align="center">Student Database System</td>
-    <td align="center">Student record management</td>
-    <td align="center">Programming / Database</td>
-  </tr>
-  <tr>
-    <td align="center">Balloon Shooting Game</td>
-    <td align="center">Assembly language game</td>
-    <td align="center">Emu8086</td>
-  </tr>
-  <tr>
-    <td align="center">Computer Networking Project</td>
-    <td align="center">University networking project</td>
-    <td align="center">Networking</td>
-  </tr>
-  <tr>
-    <td align="center">Student Performance Analytics</td>
-    <td align="center">Student performance analysis</td>
-    <td align="center">Academic Project</td>
-  </tr>
-</table>
-
-
-## GITHUB OVERVIEW
+## ACADEMIC PROJECTS
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+| PROJECT | DESCRIPTION | TECHNOLOGY |
+|:---:|:---:|:---:|
+| Library Management System | Library record management | C++ |
+| Student Database System | Student record management | Programming / Database |
+| Balloon Shooting Game | Assembly language game | Emu8086 |
+| Computer Networking Project | University networking project | Networking |
+| Student Performance Analytics System | Student performance analysis | Academic Project |
 
 </div>
 
 ---
 
-## CURRENT FOCUS
+## GITHUB STATISTICS
 
-- Improving programming and problem-solving skills.
-- Developing practical web applications.
-- Learning better software development practices.
-- Exploring Git and GitHub collaboration.
-- Building a strong foundation in Software Engineering.
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=khadijamehwish&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khadijamehwish&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+
+<br/><br/>
+
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=khadijamehwish&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
+
+---
+
+## CURRENT LEARNING & DEVELOPMENT
+
+- Strengthening programming and OOP concepts.
+- Improving web development skills.
+- Practicing database design and management.
+- Building practical software projects.
+- Learning Git and GitHub workflows.
+
+---
+
+## AREAS OF INTEREST
+
+<div align="center">
+
+`Software Development` • `Web Development` • `Problem Solving` • `Database Management`
+
+</div>
 
 ---
 
@@ -122,13 +123,18 @@ I enjoy transforming ideas into practical projects while continuously improving 
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+<a href="https://github.com/khadijamehwish">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-<br/>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-**BUILD • DEVELOP • INNOVATE • GROW**
+<br/><br/>
 
-*Thanks for visiting my profile!*
+### BUILD • DEVELOP • INNOVATE • GROW
+
+*Thank you for visiting my profile!*
 
 </div>
